@@ -1,0 +1,42 @@
+< !DOCTYPE html>
+<html lang= »fr »>
+<head>
+    <meta charset= »UTF-8 »>
+    <title>Test JS</title>
+    <link rel= »stylesheet » href= »style.css »>
+</head>
+<body>
+
+    <h1>Test JavaScript</h1>
+    <button id= »btn »>Clique-moi</button>
+    <p id= »texte »>Rien ne s’est passé…</p>
+
+    <script src= »script.js »></script>
+</body>
+</html>
+ 
+Body {
+    Font-family : Arial, sans-serif ;
+    Text-align : center ;
+    Margin-top : 50px ;
+}
+
+Button {
+    Padding : 10px 20px ;
+    Font-size : 16px ;
+    Cursor : pointer ;
+}
+
+#texte {
+    Margin-top : 20px ;
+    Color : blue ;
+}
+
+Document.getElementById(« btn »).addEventListener(« click », function() {
+    Document.getElementById(« texte »).textContent = « JavaScript fonctionne ! 🎉 » ;
+}) ;
+
+
+
+
+
